@@ -153,3 +153,31 @@ let totalSeconds = 111;
 let minits = Math.floor(totalSeconds / 60);
 let secinds = totalSeconds % 60;
 console.log(minits +  " minute(s) and " + secinds + " second(s) ");
+
+//AND
+let pickedUpChild1 = true;
+let pickedUpChild2 = true;
+let youAreAGoodParent = pickedUpChild1 && pickedUpChild2;
+console.log(youAreAGoodParent);
+
+
+
+//OR
+let isStudent = true;
+let isPensioner = false;
+
+let CangetDiscount = isStudent || isPensioner;
+
+console.log(CangetDiscount);
+
+
+// Mixed Decicions
+let isPetrol = true;
+let isDiesel = false;
+let isElectric = false;
+
+let isAValidCar = isPetrol || isDiesel ||isElectric;
+console.log ("Is a Valid Car: " + isAValidCar);
+
+let canUseCarNorway = !isDiesel && isAValidCar;
+console.log("I can use this car in Norway: " + canUseCarNorway);
