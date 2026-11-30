@@ -200,3 +200,24 @@ let parkingFine = timePassed >= timeLimit;
 console.log(parkingFine);
 
 
+// Variables
+const birthYear = 2007;
+const currentYear = 2026;
+
+const maxChildAge = 9;
+const maxTeenagerAge = 19;
+
+//logic
+const ageOfPerson = currentYear - birthYear;
+console.log("person age " + ageOfPerson);
+
+let isUnborn = ageOfPerson <0;
+let isChild = ageOfPerson <=maxChildAge && ageOfPerson >=0
+let isTeenager = ageOfPerson > maxChildAge && ageOfPerson <= maxTeenagerAge;
+let isAdult = ageOfPerson > maxTeenagerAge;
+
+
+console.log ("Is not born yet: " + isUnborn);
+console.log("Is a child: " + isChild);
+console.log("Is a teenager: " + isTeenager);
+console.log ("Is an adult: " + isAdult)
