@@ -181,3 +181,22 @@ console.log ("Is a Valid Car: " + isAValidCar);
 
 let canUseCarNorway = !isDiesel && isAValidCar;
 console.log("I can use this car in Norway: " + canUseCarNorway);
+
+let isGreater = 10 > 11;
+console.log(isGreater);
+
+let isEqual = 10 === 9;
+console.log(isEqual);
+
+let isNotEqual = 10 !== 9;
+console.log(isNotEqual);
+
+let isGreaterOrEqual = 10 >= 9;
+console.log(isGreaterOrEqual);
+
+let timePassed = 9;
+let timeLimit = 60;
+let parkingFine = timePassed >= timeLimit;
+console.log(parkingFine);
+
+
