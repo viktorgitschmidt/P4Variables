@@ -221,3 +221,13 @@ console.log ("Is not born yet: " + isUnborn);
 console.log("Is a child: " + isChild);
 console.log("Is a teenager: " + isTeenager);
 console.log ("Is an adult: " + isAdult)
+
+
+let correctPassword = true;
+
+if (correctPassword) { //Scope starts
+console.log ("Correct!");
+console.log ("Welcome!");
+} //Scope ends
+
+console.log("End");
