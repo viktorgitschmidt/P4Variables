@@ -152,4 +152,4 @@ console.log(hypotenuse);
 let totalSeconds = 111;
 let minits = Math.floor(totalSeconds / 60);
 let secinds = totalSeconds % 60;
-console.log(`${minits} minute(s) and ${secinds} second(s)`);
+console.log(minits +  " minute(s) and " + secinds + " second(s) ");
