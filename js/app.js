@@ -256,3 +256,18 @@ else {
   console.log ("Player has no backpack!")
 
 }
+let isLoggedIn = false;
+let text;
+
+// text = isLogged in ? "Logged in" : "Logged out";
+
+if  (isLoggedIn) {
+  text = ("Logged in");
+}
+
+else {
+  text = ("Logged out");
+}
+
+console.log(text);
+
