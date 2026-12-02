@@ -231,3 +231,28 @@ console.log ("Welcome!");
 } //Scope ends
 
 console.log("End");
+
+let playerTouchGround = false;
+let playerHasJetpack = false;
+let playerIsJesus = true;
+
+if (playerTouchGround) {
+  console.log ("Player is on the ground!")
+console.log ("Player can jump")
+}
+
+else if (playerHasJetpack) {
+  console.log ("Player is in the air!")
+  console.log ("Player flies away!")
+}
+
+else if (playerIsJesus) {
+  console.log ("Player can fly!")
+}
+
+else {
+  console.log ("Player is in the air!")
+  console.log ("Player CANNOT jump!")
+  console.log ("Player has no backpack!")
+
+}
